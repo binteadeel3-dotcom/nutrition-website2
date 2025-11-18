@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nutritionist Website</title>
+
+    <!-- Bootstrap CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- ========================= NAVBAR ========================= -->
+    <nav class="navbar navbar-dark bg-dark py-3 border-bottom border-warning">
+      <div class="container d-flex justify-content-between align-items-center">
+        <!-- Logo / Name -->
+        <a class="navbar-brand fw-bold" href="index.html">Nutritionist</a>
+
+        <!-- Hamburger Icon ALWAYS visible -->
+        <button
+          class="navbar-toggler d-block"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#sidebarMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ========================= SIDEBAR MENU ========================= -->
+    <div
+      class="offcanvas offcanvas-start text-bg-dark"
+      tabindex="-1"
+      id="sidebarMenu"
+    >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title fw-bold text-warning">Menu</h5>
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+        ></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-white" href="bmi.html">BMI Calculator</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-white" href="calorie.html"
+              >Calorie Calculator</a
+            >
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-white" href="about.html"
+              >About Nutritionist</a
+            >
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-white" href="success.html"
+              >Success Stories</a
+            >
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-white" href="pricing.html">Pricing Plans</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ========================= HERO SECTION ========================= -->
+    <section id="hero" class="hero-section d-flex align-items-center">
+      <div class="container text-center text-white">
+        <h1 class="display-4 fw-bold">Transform Your Health</h1>
+        <p class="lead mt-3">
+          Personalized nutrition guidance for a healthier you.
+        </p>
+        <img
+          src="assets/images/hero.jpeg"
+          class="img-fluid mt-4 fake-img"
+          alt="Hero Image"
+        />
+      </div>
+    </section>
+
+    <!-- ========================= INTRO CIRCLE ========================= -->
+    <section class="py-5 text-center bg-dark text-white">
+      <div class="container">
+        <div class="circle-intro mx-auto">
+          <p class="circle-text">Meet Your Nutritionist</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= MOVING LOGOS ========================= -->
+    <section class="py-5 bg-black">
+      <div class="container overflow-hidden">
+        <div
+          class="logo-slider d-flex"
+          style="
+            gap: 50px;
+            white-space: nowrap;
+            animation: slideLeft 20s linear infinite;
+          "
+        >
+          <img
+            src="assets/images/logo1.jpeg"
+            class="logo-item"
+            style="height: 60px"
+            alt="logo"
+          />
+          <img
+            src="assets/images/logo2.jpeg"
+            class="logo-item"
+            style="height: 60px"
+            alt="logo"
+          />
+          <img
+            src="assets/images/logo3.jpeg"
+            class="logo-item"
+            style="height: 60px"
+            alt="logo"
+          />
+          <img
+            src="assets/images/logo4.jpeg"
+            class="logo-item"
+            style="height: 60px"
+            alt="logo"
+          />
+          <img
+            src="assets/images/logo1.jpeg"
+            class="logo-item"
+            style="height: 60px"
+            alt="logo"
+          />
+          <img
+            src="assets/images/logo2.jpeg"
+            class="logo-item"
+            style="height: 60px"
+            alt="logo"
+          />
+          <img
+            src="assets/images/logo3.jpeg"
+            class="logo-item"
+            style="height: 60px"
+            alt="logo"
+          />
+        </div>
+      </div>
+    </section>
+    <style>
+      @keyframes slideLeft {
+        0% {
+          transform: translateX(100%);
+        } /* start off-screen right */
+        100% {
+          transform: translateX(-100%);
+        } /* move completely left */
+      }
+    </style>
+
+    <!-- ========================= IMAGE SECTION ========================= -->
+    <section class="py-5 bg-dark text-white">
+      <div class="container text-center">
+        <img
+          src="assets/images/pic1.jpeg"
+          class="img-fluid rounded fake-img mb-4"
+          alt="pic"
+        />
+        <img
+          src="assets/images/pic2.jpeg"
+          class="img-fluid rounded fake-img"
+          alt="pic"
+        />
+      </div>
+    </section>
+
+    <!-- ========================= TABS SECTION ========================= -->
+    <section class="py-5 bg-black text-white" id="services">
+      <div class="container">
+        <ul class="nav nav-tabs mb-4" id="servicesTab" role="tablist">
+          <li class="nav-item">
+            <button
+              class="nav-link active"
+              id="indiv-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#indiv"
+              type="button"
+            >
+              Care for Individuals
+            </button>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              id="org-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#org"
+              type="button"
+            >
+              Services for Organizations
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="indiv">
+            <p>Write text about Individual wellness programs etc etc.</p>
+          </div>
+          <div class="tab-pane fade" id="org">
+            <p>Write text about meal programs etc etc.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= CONTACT SECTION ========================= -->
+    <section id="contact" class="py-5 bg-dark text-white">
+      <div class="container text-center">
+        <h2 class="mb-3">Book an Appointment</h2>
+        <p class="mb-4">Contact us to start your wellness journey.</p>
+        <a href="#" class="btn btn-warning btn-lg">Contact Now</a>
+      </div>
+    </section>
+
+    <!-- ========================= REVIEWS ========================= -->
+    <section class="py-5 bg-black text-white">
+      <div class="container">
+        <h2 class="text-center mb-4">Client Reviews</h2>
+
+        <div
+          id="reviewsCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active text-center">
+              <p>"--------------"</p>
+            </div>
+            <div class="carousel-item text-center">
+              <p>"--------------"</p>
+            </div>
+            <div class="carousel-item text-center">
+              <p>"--------------"</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= FAQ SECTION ========================= -->
+    <section id="faq" class="py-5 bg-dark text-white">
+      <div class="container">
+        <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item bg-black text-white">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed bg-black text-white"
+                data-bs-toggle="collapse"
+                data-bs-target="#q1"
+              >
+                Do you offer online sessions?
+              </button>
+            </h2>
+            <div
+              id="q1"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">Fake answer text here.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item bg-black text-white">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed bg-black text-white"
+                data-bs-toggle="collapse"
+                data-bs-target="#q2"
+              >
+                Do you make customized diet plans?
+              </button>
+            </h2>
+            <div
+              id="q2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">Fake answer text here.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= SUBSCRIBE SECTION ========================= -->
+    <section class="py-5 bg-black text-white">
+      <div class="container">
+        <h2 class="text-center mb-4">Subscribe</h2>
+
+        <form class="mx-auto" style="max-width: 500px">
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name" />
+          </div>
+
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Your Email" />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">I'm interested in:</label><br />
+            <input type="checkbox" /> Weight loss <br />
+            <input type="checkbox" /> General wellness <br />
+            <input type="checkbox" /> Corporate programs
+          </div>
+
+          <button type="submit" class="btn btn-warning w-100">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
